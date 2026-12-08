@@ -2,15 +2,15 @@
 
 Summary:	Supplies technical and tag information about a video or audio file
 Name:	mediainfo
-Version:		26.05
+Version:		26.10
 Release:		1
-License:		BSD-2-Clause-Patent
+License:		BSD-2-Clause
 Group:	Sound
 Url:		https://mediaarea.net/en/MediaInfo
 Source0:	https://mediaarea.net/download/source/%{name}/%{version}/%{name}_%{version}.tar.bz2
 BuildRequires:		autoconf
 BuildRequires:		automake
-BuildRequires:		cmake
+#BuildRequires:		cmake
 BuildRequires:		dos2unix
 BuildRequires:		imagemagick
 BuildRequires:		libtool
@@ -36,8 +36,8 @@ BuildRequires:		pkgconfig(zlib)
 MediaInfo supplies technical and tag information about a video or audio file.
 What information can I get from MediaInfo?
 * General: title, author, director, album, track number, date, duration...
-* Video: codec, aspect, fps, bitrate...
-* Audio: codec, sample rate, channels, language, bitrate...
+* Video: codec, aspect, fps, bit-rate...
+* Audio: codec, sample rate, channels, language, bit-rate...
 * Text: language of subtitle.
 * Chapters: number of chapters, list of chapters.
 * DivX, XviD, H263, H.263, H264, x264, ASP, AVC, iTunes, MPEG-1/2, MPEG1/2,
