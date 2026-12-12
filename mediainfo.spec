@@ -3,7 +3,7 @@
 Summary:	Supplies technical and tag information about a video or audio file
 Name:	mediainfo
 Version:		26.10
-Release:		1
+Release:		2
 License:		BSD-2-Clause
 Group:	Sound
 Url:		https://mediaarea.net/en/MediaInfo
