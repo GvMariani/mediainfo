@@ -2,8 +2,8 @@
 
 Summary:	Supplies technical and tag information about a video or audio file
 Name:	mediainfo
-Version:		26.10
-Release:		2
+Version:		26.12
+Release:		1
 License:		BSD-2-Clause
 Group:	Sound
 Url:		https://mediaarea.net/en/MediaInfo
@@ -28,8 +28,8 @@ BuildRequires:		cmake(Qt6Svg)
 BuildRequires:		cmake(Qt6Widgets)
 BuildRequires:		cmake(Qt6Xml)
 BuildRequires:		cmake(Qt6WebEngineWidgets)
-BuildRequires:		pkgconfig(libmediainfo) >= 26.05
-BuildRequires:		pkgconfig(libzen) >= 0.4.41
+BuildRequires:		pkgconfig(libmediainfo) >= 26.12
+BuildRequires:		pkgconfig(libzen) >= 0.4.42
 BuildRequires:		pkgconfig(pyside6)
 BuildRequires:		pkgconfig(zlib)
 
